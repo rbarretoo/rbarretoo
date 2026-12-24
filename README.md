@@ -1,16 +1,16 @@
-## Hi there 👋
+# Rodrigo Barreto
 
-<!--
-**rbarretoo/rbarretoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer based in Brazil. Background in network infrastructure, cost & data analysis, and process automation. Currently focused on backend systems, Python automation, and AI Engineering.
 
-Here are some ideas to get you started:
+## Focus
+- **Automation & Data:** Python, Playwright, Pandas, Power BI, SQL
+- **Infrastructure & Cloud:** Linux, Tailscale, Cloudflare Pages, Git
+- **Currently building:** LLM API workflows, agentic automation, and personal financial tooling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected Work
+- **Nexus** *(Private Repo)* — Personal finance cockpit deployed on Cloudflare Pages with GitHub Gist sync and a CSV/OFX statement importer featuring keyword mapping and duplicate detection.
+- **ERP Audit Automation** — Python/Playwright pipelines for auditing and standardizing material classifications and cost centers across operational datasets.
+
+## Contact
+- Email: rodrigo.barretodias.eng@gmail.com
+- LinkedIn: [linkedin.com/in/rodrigo-barreto-eng](https://www.linkedin.com/in/rodrigo-barreto-eng)
